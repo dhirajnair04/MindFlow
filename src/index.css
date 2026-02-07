@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased font-sans selection:bg-accent-cyan/30 selection:text-white;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-glass-100 backdrop-blur-xl border border-white/10 shadow-2xl;
+  }
+
+  .glass-input {
+    @apply bg-black/20 border border-white/10 focus:border-accent-cyan/50 focus:ring-1 focus:ring-accent-cyan/50 transition-all outline-none placeholder:text-slate-500;
+  }
+
+  .neon-text-cyan {
+    text-shadow: 0 0 10px theme('colors.accent.cyan');
+  }
+
+  .neon-box-purple {
+    box-shadow: 0 0 20px -5px theme('colors.accent.purple');
+  }
+}
